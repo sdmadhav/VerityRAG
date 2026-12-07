@@ -1,0 +1,6 @@
+{
+  "name": "VerityRAG",
+  "description": "Inspectable multi-document RAG platform with boundary-aware chunking, relevance-threshold abstention, prompt-injection isolation, and strict [Chunk #N] citations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
